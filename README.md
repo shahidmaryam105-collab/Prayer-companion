@@ -5,7 +5,7 @@
   <br />
 
   <!-- Big Download Button at the Top -->
-  <a href="https://github.com/YOUR_USERNAME/prayer_companion/releases/latest">
+  <a href="https://github.com/YOUR_USERNAME/prayer_companion/releases">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD_LATEST_APK-28a745?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" height="45" />
   </a>
 
