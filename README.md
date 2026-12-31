@@ -2,6 +2,15 @@
   <h1>🕌 Prayer Companion</h1>
   <p>A clean, reliable, and modern Flutter application designed to help Muslims stay connected with their daily prayers.</p>
 
+  <br />
+
+  <!-- Big Download Button at the Top -->
+  <a href="https://github.com/YOUR_USERNAME/prayer_companion/releases/latest">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_LATEST_APK-28a745?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" height="45" />
+  </a>
+
+  <br /><br />
+
   <!-- Badges -->
   <p>
     <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter"></a>
