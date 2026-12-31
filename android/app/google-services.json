@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214119103398",
+    "project_id": "prayer-companion-1383b",
+    "storage_bucket": "prayer-companion-1383b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214119103398:android:d0acc15e1c09a75484ed67",
+        "android_client_info": {
+          "package_name": "com.example.prayer_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYVvgamYU_oqWZyAoKwty8zGs90zTkMOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
